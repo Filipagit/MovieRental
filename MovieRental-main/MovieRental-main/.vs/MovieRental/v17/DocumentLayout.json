@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\movierental.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\movierental.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\rental\\rentalfeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\rental\\rentalfeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\rental\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\rental\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\paymentproviders\\mbwayprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\paymentproviders\\mbwayprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\paymentproviders\\paypalprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\paymentproviders\\paypalprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\movie\\moviefeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\movie\\moviefeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\data\\movierentaldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\data\\movierentaldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\customer\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\customer\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\controllers\\rentalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\controllers\\rentalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|c:\\users\\filipa rebelo\\downloads\\movierental-main\\movierental-main\\movierental\\rental\\irentalfeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBD8B421-2A59-4125-A992-F4F5B1FC0D3F}|MovieRental\\MovieRental.csproj|solutionrelative:movierental\\rental\\irentalfeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MovieRental.http",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\MovieRental.http",
+              "RelativeDocumentMoniker": "MovieRental\\MovieRental.http",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\MovieRental.http",
+              "RelativeToolTip": "MovieRental\\MovieRental.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-01-06T21:21:43.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PayPalProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\PaymentProviders\\PayPalProvider.cs",
+              "RelativeDocumentMoniker": "MovieRental\\PaymentProviders\\PayPalProvider.cs",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\PaymentProviders\\PayPalProvider.cs",
+              "RelativeToolTip": "MovieRental\\PaymentProviders\\PayPalProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:12:30.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MbWayProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\PaymentProviders\\MbWayProvider.cs",
+              "RelativeDocumentMoniker": "MovieRental\\PaymentProviders\\MbWayProvider.cs",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\PaymentProviders\\MbWayProvider.cs",
+              "RelativeToolTip": "MovieRental\\PaymentProviders\\MbWayProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T21:12:23.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MovieFeatures.cs",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Movie\\MovieFeatures.cs",
+              "RelativeDocumentMoniker": "MovieRental\\Movie\\MovieFeatures.cs",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Movie\\MovieFeatures.cs",
+              "RelativeToolTip": "MovieRental\\Movie\\MovieFeatures.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:43:07.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Customer\\Customer.cs",
+              "RelativeDocumentMoniker": "MovieRental\\Customer\\Customer.cs",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Customer\\Customer.cs",
+              "RelativeToolTip": "MovieRental\\Customer\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:30:48.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RentalController.cs",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Controllers\\RentalController.cs",
+              "RelativeDocumentMoniker": "MovieRental\\Controllers\\RentalController.cs",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Controllers\\RentalController.cs",
+              "RelativeToolTip": "MovieRental\\Controllers\\RentalController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:13:55.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRentalFeatures.cs",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Rental\\IRentalFeatures.cs",
+              "RelativeDocumentMoniker": "MovieRental\\Rental\\IRentalFeatures.cs",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Rental\\IRentalFeatures.cs",
+              "RelativeToolTip": "MovieRental\\Rental\\IRentalFeatures.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:11:56.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RentalFeatures.cs",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Rental\\RentalFeatures.cs",
+              "RelativeDocumentMoniker": "MovieRental\\Rental\\RentalFeatures.cs",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Rental\\RentalFeatures.cs",
+              "RelativeToolTip": "MovieRental\\Rental\\RentalFeatures.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwBgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:08:19.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rental.cs",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Rental\\Rental.cs",
+              "RelativeDocumentMoniker": "MovieRental\\Rental\\Rental.cs",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Rental\\Rental.cs",
+              "RelativeToolTip": "MovieRental\\Rental\\Rental.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:08:16.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Program.cs",
+              "RelativeDocumentMoniker": "MovieRental\\Program.cs",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Program.cs",
+              "RelativeToolTip": "MovieRental\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:01:59.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MovieRentalDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Data\\MovieRentalDbContext.cs",
+              "RelativeDocumentMoniker": "MovieRental\\Data\\MovieRentalDbContext.cs",
+              "ToolTip": "C:\\Users\\Filipa Rebelo\\Downloads\\MovieRental-main\\MovieRental-main\\MovieRental\\Data\\MovieRentalDbContext.cs",
+              "RelativeToolTip": "MovieRental\\Data\\MovieRentalDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:38:40.204Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
